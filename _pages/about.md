@@ -13,6 +13,8 @@ Welcome to my homepage! I am an **Algorithm Expert and Researcher (Tech Genius T
 
 Before joining JD.com, I was a Postdoctoral Fellow in the [Department of Applied Mathematics](https://www.polyu.edu.hk/ama/) at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/), working with [Prof. Defeng Sun](https://www.polyu.edu.hk/ama/profile/dfsun/). I received my Ph.D. in Mathematics (Operations Research / Mathematical Programming / Artificial Intelligence) from the [Department of Mathematical Sciences](https://math.tsinghua.edu.cn/mathen/) at [Tsinghua University](https://www.tsinghua.edu.cn/en/) in 2024, supervised by [Prof. Wenxun Xing](https://math.tsinghua.edu.cn/mathen/info/1312/3525.htm) and [Prof. Shu-Cherng Fang](https://ise.ncsu.edu/people/fang/) from [NC State University](https://www.ncsu.edu/).
 
+My research has appeared in NeurIPS, Mathematical Programming, and the SIAM Journal on Mathematics of Data Science. My honors include the China National Scholarship, the Tsinghua University Excellent Doctoral Dissertation Award, and recognition as an Outstanding Graduate of Beijing.
+
 ## Employment
 
 **Algorithm Expert, Researcher, TGT, JD.com**, 2025.10 - Now 
