@@ -69,6 +69,7 @@ My research broadly lies in **AI for decision making**, with particular interest
 
 ## Selected Honors and Awards
 
+- Beijing Yicheng Talent Program
 - China National Scholarship
 - Excellent Doctoral Dissertation of Tsinghua University
 - Outstanding Graduate of Beijing
