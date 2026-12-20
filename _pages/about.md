@@ -74,6 +74,12 @@ My research broadly lies in **AI for decision making**, with particular interest
 - Excellent Doctoral Dissertation of Tsinghua University
 - Outstanding Graduate of Beijing
 
+## Selected Grants
+
+- Major Program of the National Natural Science Foundation of China
+- General Program of the National Natural Science Foundation of China
+- PolyU postdoc matching fund scheme of the Hong Kong Polytechnic University
+
 ## Conferences
 
 - China National Computer Congress 2026.
