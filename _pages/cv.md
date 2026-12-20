@@ -63,9 +63,17 @@ Supervised by [Prof. Wenxun Xing](https://math.tsinghua.edu.cn/mathen/info/1312/
 - **Jintao Xu**, [Shu-Cherng Fang](https://ise.ncsu.edu/people/fang/), [Wenxun Xing](https://math.tsinghua.edu.cn/mathen/info/1312/3525.htm). **Semidefinite Programming Approximation for a Matrix Optimization Problem over an Uncertain Linear System.** *Journal of Nonlinear and Variational Analysis*, 8(6):831–853, 2024. [[paper](https://jnva.biemdas.com/archives/2536)]
 
 ## Selected Honors and Awards
+
+- Beijing Yicheng Talent Program
 - China National Scholarship
 - Excellent Doctoral Dissertation of Tsinghua University
 - Outstanding Graduate of Beijing
+
+## Selected Grants
+
+- Major Program of the National Natural Science Foundation of China
+- General Program of the National Natural Science Foundation of China
+- PolyU postdoc matching fund scheme of the Hong Kong Polytechnic University
 
 ## Conferences
 
@@ -79,9 +87,3 @@ Supervised by [Prof. Wenxun Xing](https://math.tsinghua.edu.cn/mathen/info/1312/
 - The 24th International Symposium on Mathematical Programming (ISMP2022).
 - International Congress of Mathematicians 2022 (ICM2022).
 - The 13th Mathematical Optimization Conference of the Mathematical Programming Branch of Operations Research Society of China (MOS2021).
-
-## Funding
-My research was previously supported by
-
--  National Natural Science Foundation of China
-- PolyU postdoc matching fund scheme of the Hong Kong Polytechnic University
